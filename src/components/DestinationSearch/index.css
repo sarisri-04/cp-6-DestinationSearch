@@ -1,0 +1,51 @@
+/* Write your CSS here */
+.app-container {
+  height: 100vh;
+  width: 100vw;
+  background-color: #ffffff;
+  /* display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center; */
+}
+.heading {
+  font-size: 30px;
+  font-family: 'Roboto';
+  color: #000000;
+  text-align: center;
+}
+.search-input {
+  color: #0f172a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.search-input-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  background-color: #f1f5f9;
+  padding: 10px 12px;
+  border-radius: 8px;
+  width: 280px;
+}
+
+.search-input {
+  border: none;
+  outline: none;
+  background-color: transparent;
+  margin-left: 8px;
+  font-size: 16px;
+  color: #0f172a;
+  width: 100%;
+}
+
+.search-icon {
+  width: 20px;
+  height: 20px;
+}
